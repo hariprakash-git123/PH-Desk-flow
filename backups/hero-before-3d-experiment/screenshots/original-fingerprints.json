@@ -1,0 +1,38 @@
+{
+  "desktop-light": {
+    "nav": "3201c9f2e8a97f59",
+    "heroLeft": "aa514d0f840a316d",
+    "heroLeftHtml": "88fbe8ac3240cd80",
+    "heroLower": "bd2a2859b4ccf19c",
+    "afterSections": "40b89c390377cb62",
+    "overflow": 0,
+    "heroHeight": 849
+  },
+  "desktop-dark": {
+    "nav": "3201c9f2e8a97f59",
+    "heroLeft": "aa514d0f840a316d",
+    "heroLeftHtml": "88fbe8ac3240cd80",
+    "heroLower": "bd2a2859b4ccf19c",
+    "afterSections": "40b89c390377cb62",
+    "overflow": 0,
+    "heroHeight": 849
+  },
+  "mobile": {
+    "nav": "67ec283fd0cb349b",
+    "heroLeft": "aa514d0f840a316d",
+    "heroLeftHtml": "88fbe8ac3240cd80",
+    "heroLower": "bd2a2859b4ccf19c",
+    "afterSections": "27f9e7f692fafd8c",
+    "overflow": 0,
+    "heroHeight": 1516
+  },
+  "reduced": {
+    "nav": "3201c9f2e8a97f59",
+    "heroLeft": "b9b71fe5e2bad6f2",
+    "heroLeftHtml": "1373f00d44d68920",
+    "heroLower": "bd2a2859b4ccf19c",
+    "afterSections": "b0a8dfad1d40214e",
+    "overflow": 0,
+    "heroHeight": 849
+  }
+}

@@ -1,0 +1,6 @@
+# Keep LF line endings everywhere (also keeps backups/*/MANIFEST.sha256 checksums valid after clone).
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff2 binary
